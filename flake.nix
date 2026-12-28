@@ -4,7 +4,7 @@
   inputs = {
     # Define a fonte dos pacotes (nixpkgs).
     # 'nixos-unstable' é ótimo para desktop/Hyprland, mas use 'nixos-24.11' se preferir estabilidade.
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     zen-browser.url = "github:youwen5/zen-browser-flake";
   };
 
