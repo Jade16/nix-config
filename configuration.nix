@@ -113,7 +113,7 @@
     packages = with pkgs; [
       kdePackages.kate
     #  thunderbird
-      zotero
+      #zotero # está dando erro por ter uma dependencia insegura
       neovim
       vscode
       wezterm
@@ -133,7 +133,7 @@
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
-  nixpkgs.config.permittedInsecurePackages = [ # para instalar o stremio
+  nixpkgs.config.permittedInsecurePackages = [ 
     #"qtwebengine-5.15.19"
   ];
 
@@ -156,11 +156,7 @@
     net-tools
     openssh
     stremio-linux-shell
-  ];
-    #++ [
-      #inputs.zen-browser.packages.${pkgs.system}.default 
-    #];
-
+  ];  
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
