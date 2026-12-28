@@ -119,10 +119,13 @@
       wezterm
       alacritty
       git
-      inputs.zen-browser.packages.${pkgs.system}.default 
+      inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default 
+      tailscale
     ];
   };
 
+  # Tailscaled services
+  services.tailscale.enable = true;
 
   # Install firefox.
   programs.firefox.enable = true;
@@ -131,7 +134,7 @@
   nixpkgs.config.allowUnfree = true;
 
   nixpkgs.config.permittedInsecurePackages = [ # para instalar o stremio
-    "qtwebengine-5.15.19"
+    #"qtwebengine-5.15.19"
   ];
 
   # Habilitando o Docker 
@@ -152,7 +155,7 @@
     docker-buildx
     net-tools
     openssh
-    stremio
+    stremio-linux-shell
   ];
     #++ [
       #inputs.zen-browser.packages.${pkgs.system}.default 
